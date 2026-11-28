@@ -6,11 +6,7 @@ in
 
 {
   flake.modules.nixos.ethan = { pkgs, ... }: {
-    imports = [
-      nixos.steam
-      nixos.luciole
-    ];
-    
+        
     users.users.ethan = {
       isNormalUser = true;
       extraGroups = [ "wheel" ];

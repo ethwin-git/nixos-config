@@ -25,6 +25,8 @@ in
       nixos.noctalia-greeter
       nixos.umbriel
       nixos.nix-ld
+      nixos.steam
+      nixos.luciole
     ];
 
         networking.hostName = "Daisy";
