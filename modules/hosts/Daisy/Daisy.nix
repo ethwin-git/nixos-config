@@ -11,23 +11,26 @@ in
   flake.modules.nixos.Daisy = {
     imports = [
       ./_hardware-configuration.nix
-      inputs.home-manager.nixosModules.home-manager        
-      nixos.ethan
-      nixos.amd-cpu
-      nixos.nvidia
-      nixos.helix
-      nixos.zsh
-      nixos.boot
-      nixos.audio
-      nixos.fonts
-      nixos.nix
-      nixos.networking
-      nixos.noctalia-greeter
-      nixos.umbriel
-      nixos.nix-ld
-      nixos.steam
-      nixos.luciole
-    ];
+      inputs.home-manager.nixosModules.home-manager
+      ]
+      ++ (with nixos; [        
+      ethan
+      amd-cpu
+      nvidia
+      helix
+      zsh
+      boot
+      audio
+      fonts
+      nix
+      networking
+      noctalia-greeter
+      umbriel
+      nix-ld
+      steam
+      luciole
+      gpu-screen-recorder
+    ]);
 
         networking.hostName = "Daisy";
         time.timeZone = "America/New_York";

@@ -16,28 +16,29 @@ in
         unzip
         zip
         bat
+        vlc
       ];
     };
 
     home-manager.users.ethan = {
       home.stateVersion = "26.05";
-      imports = [
-        hmModules.git
-        hmModules.easyeffects
-        hmModules.bibata-cursors
-        hmModules.helix
-        hmModules.zsh
-        hmModules.fastfetch
-        hmModules.kitty
-        hmModules.starship
-        hmModules.pwvucontrol
-        hmModules.ssh
-        hmModules.zen-browser
-        hmModules.noctalia
-        hmModules.umbriel
-        hmModules.prismlauncher
-        hmModules.nixcord
-        hmModules.elite-dangerous
+      imports = with hmModules; [
+        git
+        easyeffects
+        bibata-cursors
+        helix
+        zsh
+        fastfetch
+        kitty
+        starship
+        pwvucontrol
+        ssh
+        zen-browser
+        noctalia
+        umbriel
+        prismlauncher
+        nixcord
+        elite-dangerous
       ];
     };
   };
