@@ -17,6 +17,7 @@ in
         zip
         bat
         vlc
+        bitwarden-desktop
       ];
     };
 
