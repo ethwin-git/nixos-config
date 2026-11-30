@@ -94,20 +94,17 @@
           "Mod+MouseForward" = "workspace-previous";
           "Mod+MouseBack" = "workspace-next";
 
-          "Mod+H" = "window-focus-left";
+          "Mod+H" = "window-focus-or-output-left";
           "Mod+J" = "window-focus-down";
           "Mod+K" = "window-focus-up";
-          "Mod+L" = "window-focus-right";
-          "Mod+Left" = "window-focus-left";
+          "Mod+L" = "window-focus-or-output-right";
+          "Mod+Left" = "window-focus-or-output-left";
           "Mod+Down" = "window-focus-down";
           "Mod+Up" = "window-focus-up";
-          "Mod+Right" = "window-focus-right";
+          "Mod+Right" = "window-focus-or-output-right";
 
           "Mod+Shift+Right" = "window-move-to-output-right";
           "Mod+Shift+Left" = "window-move-to-output-left";
-
-          "Mod+Alt+Right" = "output-focus-right";
-          "Mod+Alt+Left" = "output-focus-left";
 
           "Mod+CTRL+Alt+Left" = "column-move-left";
           "Mod+CTRL+Alt+Right" = "column-move-right";
