@@ -1,12 +1,12 @@
 [bar.default]
 background_opacity = 0.71999998390674591
 center = [ "audio_visualizer", "control-center", "audio_visualizer" ]
-end = [ "clipboard", "tray", "volume", "clock", "notifications" ]
+end = [ "tray", "Pipe", "volume", "Pipe", "clock", "Pipe", "notifications" ]
 margin_ends = 0
 panel_overlap = 0
 radius = 0
 shadow = false
-start = [ "workspaces" ]
+start = [ "workspaces", "Pipe", "weather", "Pipe", "cpu", "temp", "Pipe", "clipboard", "color_picker" ]
 
 [desktop_widgets]
 schema_version = 2
@@ -90,6 +90,7 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-2" ]
 
 [osd.kinds]
 media = false
+privacy = false
 
 [plugins]
 enabled = []
@@ -164,19 +165,25 @@ directory = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/GZ-006.jpg"
+    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/a_street_with_buildings_and_signs.png"
 
     [wallpaper.last]
-    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/GZ-006.jpg"
+    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/a_street_with_buildings_and_signs.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/GZ-006.jpg"
+    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/a_street_with_buildings_and_signs.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/GZ-006.jpg"
+    path = "/home/ethan/nixos-config/modules/desktop/noctalia/wallpapers/a_street_with_buildings_and_signs.png"
 
 [weather]
 unit = "imperial"
+
+[widget.Pipe]
+color = "primary"
+icon_color = "primary"
+text = "│"
+type = "text"
 
 [widget.audio_visualizer]
 show_when_idle = true
@@ -191,6 +198,11 @@ format = "{:%I:%M %p}"
 [widget.control-center]
 anchor = true
 custom_image = "/home/ethan/nixos-config/modules/desktop/noctalia/avatar/Nix_snowflake.svg"
+
+[widget.cpu]
+icon_color = "#ED1C24"
+stat = "cpu_temp"
+visualization = "none"
 
 [widget.media]
 hide_artist = true
@@ -222,6 +234,15 @@ type = "spacer"
 enabled = false
 length = 10
 type = "spacer"
+
+[widget.temp]
+glyph = "cpu-temperature"
+icon_color = "#76B900"
+stat = "gpu_temp"
+visualization = "none"
+
+[widget.weather]
+show_condition = false
 
 [widget.workspaces]
 pill_scale = 0.70000000000000007
