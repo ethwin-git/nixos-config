@@ -18,6 +18,7 @@ in
         bat
         vlc
         bitwarden-desktop
+        kdePackages.kdenlive
       ];
     };
 
@@ -40,6 +41,7 @@ in
         prismlauncher
         nixcord
         elite-dangerous
+        default-apps
       ];
     };
   };
