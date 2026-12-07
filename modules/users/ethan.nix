@@ -42,6 +42,7 @@ in
         nixcord
         elite-dangerous
         default-apps
+        game-launchers
       ];
     };
   };
